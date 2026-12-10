@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Video frames",
+    "description": "Lets the model watch a video: extracts JPEG frames with the bundled ffmpeg and returns them as images together with duration, size, fps, codec, and audio facts. Frames, or one contact sheet in sheet mode, are shown in the chat card as a gallery. One call samples every 0.5-10 seconds; a longer video is covered by consecutive calls that report the remaining time and where to continue. Requires an image-capable model.",
+    "detail": "docs/DETAIL.md"
+  }
+}
