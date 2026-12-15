@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "title": {
+    "en": "mark99i plugins",
+    "ru": "Плагины mark99i"
+  },
+  "description": {
+    "en": "Community plugins for DeepSeek Harness by mark99i.",
+    "ru": "Плагины сообщества для DeepSeek Harness от mark99i."
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-video-frames",
+      "title": {
+        "en": "Video frames",
+        "ru": "Кадры видео"
+      },
+      "description": {
+        "en": "Lets the model watch a video: extracts JPEG frames with the bundled ffmpeg and returns them as images together with the video parameters (duration, size, fps, codec, bitrate, audio). One call samples a window every 0.5-10 s and reports the remaining time plus the parameters for the next call; mode=\"sheet\" folds a range into one cheap contact sheet, time+crop+zoom reads fine print from source pixels, and save_to (+ send_images=false) writes timestamped writable JPEGs so a video can be cut into files without spending image tokens. The chat card shows the frames in a gallery with the covered window. Tested with DSH 0.2.2-rc.5 and 0.3.0-rc.2.",
+        "ru": "Даёт модели посмотреть видео: извлекает кадры JPEG встроенным ffmpeg и возвращает их изображениями вместе с параметрами видео (длительность, размер, fps, кодек, битрейт, звук). Один вызов берёт окно выборки с интервалом 0.5-10 с и сообщает остаток и параметры следующего вызова; mode=\"sheet\" складывает диапазон в один дешёвый контактный лист, time+crop+zoom читает мелкий текст из исходных пикселей, а save_to (+ send_images=false) пишет именованные JPEG с таймкодом, так что видео можно нарезать в файлы без затрат image-токенов. В чате кадры показываются галереей с покрытым окном. Проверено на DSH 0.2.2-rc.5 и 0.3.0-rc.2."
+      },
+      "icon": "https://raw.githubusercontent.com/mark99i/dsh-video-frames/main/icon.svg",
+      "author": "Mark Smirnov",
+      "homepage": "https://github.com/mark99i/dsh-video-frames",
+      "repository": {
+        "url": "https://github.com/mark99i/dsh-video-frames"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "plugin",
+          "video",
+          "frames",
+          "ffmpeg",
+          "crop",
+          "contact-sheet",
+          "multimodal"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1797299788,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mark99i/dsh-video-frames",
+            "commit": "1b43b465e6bed6b8d27f7db866d7687f06ed742e"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ]
+    }
+  ]
+}
