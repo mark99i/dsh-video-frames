@@ -56,13 +56,24 @@ model: «С 00:00 до 00:02 — тестовый паттерн, затем …
 - Read-only: it only reads the source file and stores frames; no network, no writes to
   the workspace.
 
+## Install
+
+- **Plugins → Add plugin** and paste `https://github.com/mark99i/dsh-video-frames`; or in
+  the Discover tab (with the plugin-market bundle) add the index source
+  `https://raw.githubusercontent.com/mark99i/dsh-video-frames/main/market/index.json` and
+  install from there.
+- For a local checkout, install the bundle by folder and run `pnpm install` once inside the
+  checkout so the ffmpeg binary and `@deepseek-ai/schemastery` are present.
+
 ## Requirements
 
+- Tested with DSH **0.2.2-rc.5** and **0.3.0-rc.2**; no DSH version is required
+  (`engines.dsh` is `*`), and the plugin's dependencies are version ranges rather than pins.
 - A model route that declares **image** input. On a text-only model the tool refuses with
   an explanation instead of failing later.
 - The `ffmpeg-static` dependency built in the plugin directory. Its install script
   downloads the platform binary once; the first bundle installation reports
-  `pendingBuilds: ["ffmpeg-static@5.3.0"]` and needs one approval
+  `pendingBuilds: ["ffmpeg-static"]` and needs one approval
   (`plugin_manager` `approvedBuilds`). Without a built binary the tool says exactly that
   and suggests `pnpm install` in the plugin directory or the `ffmpegPath` override.
 

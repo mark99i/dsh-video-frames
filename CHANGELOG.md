@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.6.0
+
+- Checked for DSH 0.2.2-rc.5 and 0.3.0-rc.2: the upgrade-guide surfaces the plugin uses (tool
+  registration and the `output` contract, `subprocess`, `fs`, `attachments`,
+  `llm.resolveModelInfo`, `workingDirectory.ensure`, the `tool.call.toolview` slot and its
+  props, the shared `react`/`react-dom` module table, locale registration, and all 14 theme
+  tokens) are unchanged between those releases. No DSH version is required or excluded:
+  `engines.dsh` is `*`.
+- Dependencies are version ranges, not pins: `@deepseek-ai/schemastery` `^3.20.0` (moved from
+  3.19.0 to the version the 0.3.0 line ships) and `ffmpeg-static` `^5.3.0`; the pnpm build
+  allowance names the package without a version.
+- Checked: 78/78 tests against the 0.2.2-rc.5 and 0.3.0-rc.2 runtime package sets; a
+  0.3.0-rc.2 web profile booted with the plugin, listed its client bundle in the boot graph,
+  and served it; a runtime probe registered and executed `video_frames`; the running
+  0.2.2-rc.5 profile reloaded the plugin and executed `video_frames`.
+
 ## 0.5.2
 
 - The tool description now tells the model to prefer this tool over hand-built ffmpeg/OCR/shell
